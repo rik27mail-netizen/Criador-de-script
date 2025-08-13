@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Scripts Roblox",
+  "description": "Um aplicativo para gerar scripts Lua para Roblox a partir de prompts de texto usando IA. Ideal para criar funcionalidades rapidamente em seus jogos.",
+  "requestFramePermissions": []
+}
